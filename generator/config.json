@@ -42,6 +42,23 @@
       "plantilla": "interiores",
       "etiqueta": "Diseño de interiores",
       "emoji": "🛋️"
+    },
+    "colegio": {
+      "plantilla": "colegio",
+      "etiqueta": "Colegio / nido",
+      "emoji": "🏫"
+    },
+    "academia": {
+      "plantilla": "colegio",
+      "etiqueta": "Academia preuniversitaria",
+      "emoji": "📚",
+      "nota": "Usa la plantilla colegio (provisional) hasta tener plantilla propia"
+    },
+    "instituto": {
+      "plantilla": "colegio",
+      "etiqueta": "Instituto superior",
+      "emoji": "🎓",
+      "nota": "Usa la plantilla colegio (provisional) hasta tener plantilla propia"
     }
   }
 }

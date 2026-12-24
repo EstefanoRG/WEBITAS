@@ -80,9 +80,9 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 800; line-height: 0.
 /* ---------- Header (blanco como el original) ---------- */
 .topbar { position: sticky; top: 0; z-index: 50; background: var(--surface); color: var(--head); border-bottom: 1px solid var(--line); }
 .topbar__inner { width: var(--wrap); margin-inline: auto; height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: 18px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; }
-.brand__mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 9px; background: var(--blue); color: #fff; font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; transform: skewX(-8deg); }
-.brand__name { font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; letter-spacing: 0.02em; color: var(--head); }
+.brand { display: inline-flex; align-items: center; gap: 10px; min-width: 0; }
+.brand__mark { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 9px; background: var(--blue); color: #fff; font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; transform: skewX(-8deg); flex-shrink: 0; }
+.brand__name { font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; letter-spacing: 0.02em; color: var(--head); min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .brand__name b { color: var(--blue); font-weight: 800; }
 
 .menu { display: flex; align-items: center; gap: 24px; }
@@ -90,7 +90,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 800; line-height: 0.
 .menu > a:hover { color: var(--blue); }
 .menu__acciones { display: flex; align-items: center; }
 
-.topbar__acciones { display: flex; align-items: center; gap: 6px; }
+.topbar__acciones { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
 .topbar__tel { display: inline-flex; align-items: center; gap: 7px; font-weight: 600; font-size: 0.92rem; color: var(--head); padding: 0 10px; min-height: 42px; border-radius: 8px; }
 .topbar__tel:hover { background: var(--blue-soft); color: var(--blue); }
 .tema { display: grid; place-items: center; width: 42px; height: 42px; border: 0; border-radius: 8px; background: transparent; color: var(--head); cursor: pointer; }
@@ -113,7 +113,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 800; line-height: 0.
 .hero { position: relative; overflow: hidden; color: var(--text); background: linear-gradient(180deg, color-mix(in srgb, var(--blue) 6%, var(--surface)) 0%, var(--surface) 70%); padding: clamp(40px, 6vw, 76px) 0; }
 .hero__bg { position: absolute; inset: 0; pointer-events: none; background-image: repeating-linear-gradient(115deg, rgba(0, 98, 255, 0.05) 0 2px, transparent 2px 26px); mask-image: linear-gradient(180deg, #000, transparent 82%); }
 .hero__inner { position: relative; width: var(--wrap); margin-inline: auto; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
-.hero h1 { font-size: clamp(2.6rem, 1.3rem + 6vw, 5rem); margin-top: 18px; }
+.hero h1 { font-size: clamp(2.6rem, 1.3rem + 6vw, 5rem); margin-top: 18px; text-wrap: balance; overflow-wrap: break-word; }
 .hero h1 em { font-style: normal; color: var(--blue); }
 .hero__lead { margin-top: 20px; max-width: 48ch; font-size: clamp(1rem, 0.95rem + 0.4vw, 1.2rem); color: var(--muted); }
 .hero__cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
@@ -141,13 +141,19 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 800; line-height: 0.
 .hero__card-num { font-family: var(--font-display); font-weight: 800; font-size: 1.9rem; color: var(--blue); line-height: 1; }
 .hero__card-txt { font-size: 0.82rem; color: var(--muted); }
 
-/* ---------- Galería ---------- */
-.galeria { background: var(--surface); padding: clamp(56px, 8vw, 100px) 0; }
-.galeria__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
-.galeria__item { position: relative; overflow: hidden; border-radius: var(--radius); background: var(--gris); aspect-ratio: 4 / 3; margin: 0; }
-.galeria__item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s var(--ease); }
-.galeria__item:hover img { transform: scale(1.04); }
-@media (max-width: 900px) { .galeria__grid { grid-template-columns: repeat(2, 1fr); } }
+/* ---------- Marcas (banda azul, marquesina) ---------- */
+.marcas { background: var(--blue); }
+.marcas__inner { width: var(--wrap); margin-inline: auto; padding: 22px 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.marcas__fila { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 30px; min-width: 0; }
+.marcas__label { flex-shrink: 0; width: 200px; font-family: var(--font-display); text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.82rem; color: rgba(255, 255, 255, 0.85); }
+.marquee { position: relative; flex: 1 1 260px; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.marquee__track { display: flex; align-items: center; width: max-content; }
+.marquee__track.is-anim { animation: marquee 34s linear infinite; }
+.marquee__track--sup.is-anim { animation-duration: 46s; }
+.marquee:hover .marquee__track.is-anim, .marquee:focus-within .marquee__track.is-anim { animation-play-state: paused; }
+.marquee__track img { flex-shrink: 0; height: auto; width: auto; max-height: 34px; max-width: 132px; margin-right: 46px; opacity: 0.92; }
+.marquee__track--sup img { max-height: 26px; max-width: 116px; }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
 /* ---------- Nosotros ---------- */
 .nosotros { background: var(--surface); padding: clamp(56px, 8vw, 100px) 0; }
@@ -171,12 +177,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 800; line-height: 0.
 .productos__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
 .prod { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease), border-color var(--dur) var(--ease); }
 .prod:hover { transform: translateY(-4px); box-shadow: var(--shadow-soft); border-color: color-mix(in srgb, var(--blue) 45%, var(--line)); }
-.prod__img { height: 130px; border-radius: 10px; margin-bottom: 14px; position: relative; overflow: hidden; }
-.prod__img::after { content: ""; position: absolute; inset: 0; background-image: radial-gradient(circle at 72% 26%, rgba(255, 255, 255, 0.3), transparent 46%); }
-.prod__img--a { background: linear-gradient(135deg, #0062ff, #002a6b); }
-.prod__img--b { background: linear-gradient(135deg, #2a2f3a, #0c0f16); }
-.prod__img--c { background: linear-gradient(135deg, #0040dd, #001b4d); }
-.prod__img--d { background: linear-gradient(135deg, #3a4252, #0d1118); }
+.prod__img { height: 130px; width: 100%; border-radius: 10px; margin-bottom: 14px; overflow: hidden; object-fit: cover; display: block; }
 .prod__tag { align-self: flex-start; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--blue); }
 .prod h3 { font-family: var(--font-texto); text-transform: none; font-weight: 700; font-size: 1rem; line-height: 1.3; margin-top: 6px; color: var(--head); }
 .prod__desc { color: var(--muted); font-size: 0.85rem; margin-top: 2px; }
@@ -194,8 +195,8 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 800; line-height: 0.
 .svc:hover { transform: translateY(-5px); border-color: color-mix(in srgb, var(--blue) 45%, var(--line)); box-shadow: var(--shadow); }
 .svc:hover::after { transform: scaleX(1); }
 .svc--destacado { grid-column: span 2; background: linear-gradient(150deg, var(--blue), var(--blue-2)); color: #fff; border-color: transparent; }
-.svc--destacado h3 { color: #fff; }
-.svc--destacado p { color: rgba(255, 255, 255, 0.88); }
+.svc.svc--destacado h3 { color: #fff; }
+.svc.svc--destacado p { color: rgba(255, 255, 255, 0.92); }
 .svc--destacado .svc__cta { color: #fff; }
 .svc--destacado .svc__icon { background: rgba(255, 255, 255, 0.2); color: #fff; }
 .svc__num { position: absolute; top: 18px; right: 22px; font-family: var(--font-display); font-weight: 800; font-size: 2rem; color: currentColor; opacity: 0.1; line-height: 1; }
@@ -221,8 +222,9 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 800; line-height: 0.
 .info { display: grid; gap: 16px; }
 .info li { display: flex; gap: 14px; align-items: flex-start; }
 .info__ico { display: grid; place-items: center; width: 42px; height: 42px; flex-shrink: 0; border-radius: 12px; background: var(--blue-soft); color: var(--blue); font-size: 1.1rem; }
+.info__ico svg { width: 19px; height: 19px; display: block; }
 .info b { display: block; font-family: var(--font-display); text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.76rem; color: var(--blue); margin-bottom: 3px; }
-.info a, .info span { display: block; font-size: 1rem; color: var(--text); }
+.info div a, .info div span { display: block; font-size: 1rem; color: var(--text); }
 .info a:hover { color: var(--blue); text-decoration: underline; }
 .contacto__info .btn { justify-self: start; }
 .contacto__mapa { margin-top: 40px; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--line); height: clamp(280px, 40vw, 420px); }
@@ -277,6 +279,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
 
 @media (max-width: 640px) {
   :root { --header-h: 64px; }
+  .brand__name { font-size: 1.2rem; }
   .topbar__tel span { display: none; }
   .hero { padding-top: 30px; }
   .hero__cta { display: grid; grid-template-columns: 1fr; }
@@ -286,6 +289,11 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 8px); }
   .svc--destacado { grid-column: span 1; }
   .pie__activar { flex-direction: column; align-items: flex-start; }
   .wsp-float { right: 16px; bottom: 16px; }
+}
+
+@media (max-width: 640px) {
+  .marcas__label { width: auto; }
+  .marquee__track img { margin-right: 28px; }
 }
 
 @media (min-width: 641px) {

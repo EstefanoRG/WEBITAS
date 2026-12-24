@@ -69,7 +69,6 @@
 
       <nav class="menu" id="menu" aria-label="Principal">
         <a href="#inicio">Inicio</a>
-        <a href="#galeria">Galería</a>
         <a href="#nosotros">Nosotros</a>
         <a href="#productos">Tienda</a>
         <a href="#servicios">Servicios</a>
@@ -124,19 +123,47 @@
       </div>
     </section>
 
-    <!-- GALERÍA -->
-    <section class="galeria" id="galeria" aria-label="Nuestro taller">
-      <div class="wrap">
-        <header class="head">
-          <p class="eyebrow eyebrow--dark"><span></span>Nuestro taller</p>
-          <h2 class="head__title">Así trabajamos</h2>
-          <p class="head__sub">Mantenimiento, frenos, motor y lavado. Todo en un solo lugar.</p>
-        </header>
-        <div class="galeria__grid">
-          <figure class="galeria__item"><img src="https://images.pexels.com/photos/8985452/pexels-photo-8985452.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Mecánico revisando el motor de un vehículo" width="800" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>
-          <figure class="galeria__item"><img src="https://images.pexels.com/photos/4488637/pexels-photo-4488637.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Auto dentro del taller automotriz" width="800" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>
-          <figure class="galeria__item"><img src="https://images.pexels.com/photos/3807386/pexels-photo-3807386.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Técnico inflando un neumático" width="800" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>
-          <figure class="galeria__item"><img src="https://images.pexels.com/photos/3354648/pexels-photo-3354648.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Lavado de auto con espuma" width="800" height="600" loading="lazy" decoding="async" referrerpolicy="no-referrer"></figure>
+    <!-- MARCAS (banda de marcas, igual que la demo original) -->
+    <section class="marcas" aria-label="Marcas que atendemos">
+      <div class="marcas__inner">
+        <div class="marcas__fila">
+          <p class="marcas__label">Atendemos todas las marcas</p>
+          <div class="marquee">
+            <div class="marquee__track marquee__track--autos" data-marquee>
+              <img src="img/marcas/toyota.png" alt="Toyota" height="34" loading="lazy" decoding="async">
+              <img src="img/marcas/hyundai.png" alt="Hyundai" height="34" loading="lazy" decoding="async">
+              <img src="img/marcas/bmw.png" alt="BMW" height="34" loading="lazy" decoding="async">
+              <img src="img/marcas/jeep.png" alt="Jeep" height="34" loading="lazy" decoding="async">
+              <img src="img/marcas/audi.png" alt="Audi" height="34" loading="lazy" decoding="async">
+              <img src="img/marcas/honda.png" alt="Honda" height="34" loading="lazy" decoding="async">
+              <img src="img/marcas/peugeot.png" alt="Peugeot" height="34" loading="lazy" decoding="async">
+              <img src="img/marcas/bridgestone.png" alt="Bridgestone" height="34" loading="lazy" decoding="async">
+              <img src="img/marcas/bosch.png" alt="Bosch" height="34" loading="lazy" decoding="async">
+            </div>
+          </div>
+        </div>
+        <div class="marcas__fila">
+          <p class="marcas__label">Trabajamos con</p>
+          <div class="marquee">
+            <div class="marquee__track marquee__track--sup" data-marquee>
+              <img src="img/marcas/mopar.png" alt="Mopar" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/valeo.png" alt="Valeo" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/castrol.png" alt="Castrol" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/denso.png" alt="Denso" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/mobis.png" alt="Mobis" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/mobil.png" alt="Mobil" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/liquimoly.png" alt="Liqui Moly" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/valvoline.png" alt="Valvoline" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/stp.png" alt="STP" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/wurth.png" alt="Würth" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/sonax.png" alt="Sonax" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/bluechem.png" alt="Blue Chem" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/hagen.png" alt="Hagen" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/mando.png" alt="Mando" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/reinigen.png" alt="Reinigen" height="28" loading="lazy" decoding="async">
+              <img src="img/marcas/vextron.png" alt="Vextron" height="28" loading="lazy" decoding="async">
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -171,7 +198,7 @@
 
         <div class="productos__grid">
           <article class="prod">
-            <div class="prod__img prod__img--a" aria-hidden="true"></div>
+            <img class="prod__img" src="https://images.pexels.com/photos/13065691/pexels-photo-13065691.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Aceite de motor para tu vehículo" width="600" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <span class="prod__tag">Lubricantes</span>
             <h3>Aceite de motor</h3>
             <p class="prod__desc">Mineral, semisintético y sintético</p>
@@ -181,7 +208,7 @@
             </div>
           </article>
           <article class="prod">
-            <div class="prod__img prod__img--b" aria-hidden="true"></div>
+            <img class="prod__img" src="https://images.pexels.com/photos/11074558/pexels-photo-11074558.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Filtro de aire para motor" width="600" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <span class="prod__tag">Filtros</span>
             <h3>Filtros de aire, aceite y combustible</h3>
             <p class="prod__desc">Originales y alternativos</p>
@@ -191,7 +218,7 @@
             </div>
           </article>
           <article class="prod">
-            <div class="prod__img prod__img--c" aria-hidden="true"></div>
+            <img class="prod__img" src="https://images.pexels.com/photos/12912922/pexels-photo-12912922.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Disco de freno perforado" width="600" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <span class="prod__tag">Frenos</span>
             <h3>Pastillas y discos de freno</h3>
             <p class="prod__desc">Para autos y camionetas</p>
@@ -201,7 +228,7 @@
             </div>
           </article>
           <article class="prod">
-            <div class="prod__img prod__img--d" aria-hidden="true"></div>
+            <img class="prod__img" src="https://images.pexels.com/photos/13065689/pexels-photo-13065689.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Batería de auto con cargador" width="600" height="400" loading="lazy" decoding="async" referrerpolicy="no-referrer">
             <span class="prod__tag">Baterías</span>
             <h3>Baterías y servicio de carga</h3>
             <p class="prod__desc">Prueba y cambio</p>
@@ -304,19 +331,19 @@
           <aside class="contacto__info">
             <ul class="info">
               <li>
-                <span class="info__ico" aria-hidden="true">✆</span>
+                <span class="info__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H8l-4 4V5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2z"/></svg></span>
                 <div><b>WhatsApp</b><a href="https://wa.me/51977333444" target="_blank" rel="noopener">+51 977 333 444</a></div>
               </li>
               <li>
-                <span class="info__ico" aria-hidden="true">☎</span>
+                <span class="info__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
                 <div><b>Teléfono fijo</b><a href="tel:+51977333444">+51 977 333 444</a></div>
               </li>
               <li>
-                <span class="info__ico" aria-hidden="true">✉</span>
+                <span class="info__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
                 <div><b>Correo</b><a href="mailto:ventas@elmotor.pe">ventas@elmotor.pe</a></div>
               </li>
               <li>
-                <span class="info__ico" aria-hidden="true">⌖</span>
+                <span class="info__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
                 <div><b>Ubicación</b><span>Av. Pachacútec 220, Lurigancho</span></div>
               </li>
             </ul>
