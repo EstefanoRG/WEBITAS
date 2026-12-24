@@ -1,0 +1,32 @@
+{
+  "searchStringsArray": [
+    "colegio privado",
+    "nido",
+    "academia preuniversitaria",
+    "institución educativa privada",
+    "instituto técnico"
+  ],
+  "locationQuery": "Lima, Peru",
+  "locations": [
+    "Santiago de Surco, Lima, Peru",
+    "Miraflores, Lima, Peru",
+    "San Isidro, Lima, Peru",
+    "La Molina, Lima, Peru",
+    "San Borja, Lima, Peru",
+    "Surquillo, Lima, Peru",
+    "Jesús María, Lima, Peru",
+    "Lince, Lima, Peru",
+    "Pueblo Libre, Lima, Peru",
+    "Magdalena del Mar, Lima, Peru"
+  ],
+  "maxCrawledPlacesPerSearch": 16,
+  "language": "es",
+  "skipClosedPlaces": true,
+  "scrapePlaceDetailPage": false,
+  "webitas": {
+    "includeWebs": true,
+    "excludePublic": true,
+    "budgetUsd": 4.45,
+    "nota": "Barrido de distritos de Lima con mayor capacidad de pago (Surco, Miraflores, San Isidro, La Molina, San Borja, Surquillo, Jesús María, Lince, Pueblo Libre, Magdalena). Hasta 16 lugares por término x 5 términos x 10 distritos = 800 lugares (~$3.80 en plan FREE). Excluye instituciones públicas. Tope de gasto: $4.45 del ciclo."
+  }
+}

@@ -59,6 +59,12 @@
       "etiqueta": "Instituto superior",
       "emoji": "🎓",
       "nota": "Usa la plantilla colegio (provisional) hasta tener plantilla propia"
+    },
+    "idiomas": {
+      "plantilla": "colegio",
+      "etiqueta": "Escuela de idiomas",
+      "emoji": "🌐",
+      "nota": "Usa la plantilla colegio (provisional) hasta tener plantilla propia"
     }
   }
 }
